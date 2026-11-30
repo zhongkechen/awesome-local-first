@@ -119,6 +119,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 
 ### Bookmarks & Browser Sync
 
+- [Bracemark](https://bracemark.com) - Open-source (AGPL-3.0) bookmark manager for the web, iOS, Android, Chrome and Firefox; each device keeps the library in a local database (IndexedDB or SQLite) that opens, searches and saves edits offline, with HTML, CSV and full-backup export. Requires an account, and always-on sync through Bracemark's servers end-to-end encrypts the library; opt-in server link previews send URLs to its link-extraction service, no analytics code is shipped, and it is free up to 200 links with a paid subscription for more.
 - [Floccus](https://github.com/floccusaddon/floccus) - Open-source (MPL-2.0) cross-browser bookmark and tab sync extension keeping local browser bookmarks as the primary copy, with export and user-controlled sync via WebDAV, Nextcloud, Git, or Google Drive.
 
 ### Design & Spatial Canvases
