@@ -45,6 +45,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ## Libraries
 
 - [automerge](https://github.com/automerge/automerge) - A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
+- [BarterScore Engine](https://github.com/barterscoreengine/barterscore) - Zero-dependency, local-first JavaScript library calculating barter parity for survival goods and human services.
 - [cr-sqlite](https://github.com/vlcn-io/cr-sqlite) - A SQLite extension that adds CRDT-backed tables for local-first applications.
 - [DXOS](https://github.com/dxos/dxos) - Local-first application framework built around ECHO, a peer-to-peer CRDT database for offline-capable web apps. Source-available (FSL-1.1-Apache-2.0).
 - [ElectricSQL](https://github.com/electric-sql/electric) - A sync engine for building local-first apps on top of Postgres.
