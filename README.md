@@ -129,6 +129,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### File Sync & Storage
 
 - [git-annex](https://git-annex.branchable.com/) - Open-source (AGPL-3.0) distributed file management and multi-device synchronization tool built on Git, keeping primary file copies under user control across offline and online devices.
+- [Resilio Sync](https://www.resilio.com/sync/) - Proprietary desktop peer-to-peer file sync (free for non-commercial use with license registration and activation) that keeps fully synced files in ordinary folders accessible offline and supports LAN-only sync. Internet sync can use Resilio's tracker for peer discovery and its relay for encrypted transfers, shared folder links open a Resilio-hosted page, and desktop update checks are configurable.
 - [Syncthing](https://github.com/syncthing/syncthing) - Open-source (MPL-2.0) decentralized peer-to-peer continuous file synchronization application with no central server, keeping primary copies on each user's devices.
 
 ### Maps, GIS & Field Data
