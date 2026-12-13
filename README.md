@@ -125,6 +125,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Design & Spatial Canvases
 
 - [Muse](https://museapp.com/) - Proprietary offline-first spatial thinking canvas for Mac and iPad with local-first document storage, export options, and optional multi-device sync and collaboration.
+- [Can](https://can.zeeland.studio/) - Proprietary local-first infinite canvas for macOS and web combining notes, documents, mind maps, and flowcharts with zero login required, local IndexedDB/SQLite storage, and an optional MCP integration for AI assistants.
 
 ### File Sync & Storage
 
