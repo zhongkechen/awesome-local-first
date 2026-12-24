@@ -98,6 +98,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce that stores conversations, files, agent configuration, and model credentials locally. Prompts and selected file content are sent directly to the configured model provider, and hosted builds may support cloud sync.
 - [Super Productivity](https://github.com/super-productivity/super-productivity) - Open-source (MIT) offline-first task manager and time tracker with local storage, JSON backup/export, and optional multi-device sync via WebDAV, Dropbox, Nextcloud, or local file sync.
 - [Tasks.org](https://github.com/tasks/tasks) - Open-source (GPL-3.0) offline-first Android task manager with local storage, JSON backup/export, and optional sync via CalDAV, DAVx5, EteSync, DecSync, or paid Tasks.org Cloud.
+- [Word Atlas (Ciguang)](https://api.billswise.cn/app/en/) - 100% offline, zero-ad native iOS English vocabulary app powered by local SQLite, native Swift FSRS-6 spaced repetition, and an open-source CC BY 4.0 illustrated lexicon ([GitHub](https://github.com/designfuchen/word-atlas)).
 
 ### Communication
 
