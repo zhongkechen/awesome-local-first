@@ -112,6 +112,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Finance
 
 - [Actual](https://github.com/actualbudget/actual) - Local-first personal finance app with optional sync and end-to-end encrypted budget data.
+- [Barabar](https://github.com/peteti-avinash/barabar) - Splits group expenses offline in the browser. Groups are kept on the device and merged by sending a link, QR code or file; no account, server or telemetry.
 
 ### Retail & Commerce
 
