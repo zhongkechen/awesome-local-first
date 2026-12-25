@@ -139,6 +139,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 - [CoMapeo](https://comapeo.app/) - Open-source (GPL-3.0) offline-first mapping and field documentation app built on peer-to-peer sync (Hypercore) for collecting and synchronizing geospatial records over local Wi-Fi without internet access.
 - [Mergin Maps](https://github.com/MerginMaps/mobile) - Open-source (GPL-2.0) offline-first mobile GIS field data collection app backed by local GeoPackage files with diff-based (GeoDiff) multi-device synchronization via hosted or self-hosted servers.
 - [QField](https://github.com/opengisch/QField) - Open-source (GPL-2.0) offline-first mobile GIS app built on QGIS, storing projects locally in GeoPackage files with incremental sync via QFieldCloud or user-managed storage.
+- [Velorki](https://github.com/orkitec/velorki) - Open-source (AGPL-3.0) bike route planner, navigation and ride recorder for iOS and Android that stores routes and rides on the device, routes offline in downloaded regions, and optionally syncs through the user's own iCloud or Google Drive. No account or analytics; map tiles, online search, weather and update checks use the network, and an optional subscription covers server features.
 
 ### Passwords & Secrets
 
