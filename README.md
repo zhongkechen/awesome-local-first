@@ -70,6 +70,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 
 ### Developer Tools
 
+- [Dawnstack](https://github.com/ydlixd/Dawnstack) - Local-first Electron workspace for multiple coding-agent CLIs, storing sessions in local SQLite with Markdown export and an optional self-hosted Java service for team sharing and incremental sync. Open-source (Apache-2.0); contacts GitHub Releases for update checks by default.
 - [git-bug](https://github.com/git-bug/git-bug) - Distributed, offline-first bug tracker that embeds issues and comments as operation DAGs inside Git objects and syncs over standard Git remotes. Open-source (GPL-3.0).
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Local-first, encrypted, append-only knowledge store in Rust with device sync and CLI/MCP access through scoped, expiring grants. Developer alpha.
 - [Radicle](https://radicle.xyz/) - Peer-to-peer code collaboration stack built on Git and gossip replication; works offline with CRDT-backed Collaborative Objects (COBs) for issues and patches. Open-source (MIT / Apache-2.0).
