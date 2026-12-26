@@ -94,7 +94,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Productivity
 
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - Local-first workspace for documents, whiteboards, and knowledge management.
-- [Anki](https://github.com/ankitects/anki) - Open-source (AGPL-3.0) offline-first spaced-repetition flashcard app backed by local SQLite, with `.apkg`/`.colpkg` backup exports and optional multi-device sync via AnkiWeb or a self-hosted sync server.
+- [Anki](https://github.com/ankitects/anki) - Open-source (AGPL-3.0) offline-first spaced-repetition flashcard app backed by local SQLite, with `.apkg`/`.colpkg` backup exports and optional multi-device sync via AnkiWeb or a self-hosted sync server. 
+- [GSD Task Manager](https://github.com/vscarpenter/gsd-task-manager) - Open-source (MIT) Eisenhower matrix task manager that keeps tasks in the browser's IndexedDB and works offline as a cached PWA, with JSON import and export. Optional multi-device sync sends task data to a PocketBase server, either the hosted service or one you run yourself with Docker, and signing in uses Google, Apple, or GitHub. The app ships no error-reporting SDK.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce that stores conversations, files, agent configuration, and model credentials locally. Prompts and selected file content are sent directly to the configured model provider, and hosted builds may support cloud sync.
 - [Super Productivity](https://github.com/super-productivity/super-productivity) - Open-source (MIT) offline-first task manager and time tracker with local storage, JSON backup/export, and optional multi-device sync via WebDAV, Dropbox, Nextcloud, or local file sync.
 - [Tasks.org](https://github.com/tasks/tasks) - Open-source (GPL-3.0) offline-first Android task manager with local storage, JSON backup/export, and optional sync via CalDAV, DAVx5, EteSync, DecSync, or paid Tasks.org Cloud.
