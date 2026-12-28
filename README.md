@@ -96,6 +96,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - Local-first workspace for documents, whiteboards, and knowledge management.
 - [Anki](https://github.com/ankitects/anki) - Open-source (AGPL-3.0) offline-first spaced-repetition flashcard app backed by local SQLite, with `.apkg`/`.colpkg` backup exports and optional multi-device sync via AnkiWeb or a self-hosted sync server.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce that stores conversations, files, agent configuration, and model credentials locally. Prompts and selected file content are sent directly to the configured model provider, and hosted builds may support cloud sync.
+- [Pin](https://github.com/Sonnik73/Pin) - Open-source (GPL-3.0) offline planner for Android and Windows with local storage, a restorable planner archive, Markdown export, and optional Google Drive sync. GitHub builds check releases for updates.
 - [Super Productivity](https://github.com/super-productivity/super-productivity) - Open-source (MIT) offline-first task manager and time tracker with local storage, JSON backup/export, and optional multi-device sync via WebDAV, Dropbox, Nextcloud, or local file sync.
 - [Tasks.org](https://github.com/tasks/tasks) - Open-source (GPL-3.0) offline-first Android task manager with local storage, JSON backup/export, and optional sync via CalDAV, DAVx5, EteSync, DecSync, or paid Tasks.org Cloud.
 
