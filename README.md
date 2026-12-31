@@ -154,6 +154,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Research, Reading & Media
 
 - [AntennaPod](https://github.com/AntennaPod/AntennaPod) - Open-source (GPL-3.0) offline-first Android podcast player backed by local SQLite, with OPML and full database backups plus optional multi-device sync via gpodder.net or Nextcloud.
+- [Bible Tracker](https://changelinglabs.com/bible-tracker/) - Open-source (MIT) offline-first read-through-the-Bible progress tracker (installable PWA) keeping chapter grids, streaks and notes in local storage, with JSON export/import and optional multi-device sync via Supabase email-code sign-in. Uses cookieless GoatCounter pageviews on the production domain only.
 - [KOReader](https://github.com/koreader/koreader) - Open-source (AGPL-3.0) offline-first e-book reader for e-ink and mobile devices with local book and annotation storage/exports, plus built-in reading progress sync via kosync or a self-hosted sync server.
 - [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) - Open-source (MIT) offline-first RSS feed reader backed by local SQLite with OPML export and optional multi-device sync via iCloud, FreshRSS, Feedbin, or compatible services.
 - [Zotero](https://github.com/zotero/zotero) - Open-source (AGPL-3.0) offline-first reference and research manager backed by local SQLite, with BibTeX/RIS/CSL and library export plus optional multi-device sync via Zotero Sync or WebDAV.
