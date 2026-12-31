@@ -150,6 +150,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full inclusion criteria, licensing an
 ### Personal Tracking & Journaling
 
 - [Lotti](https://github.com/matthiasn/lotti) - Open-source (GPL-3.0) local-first personal tracking, journaling, and task app backed by local SQLite, vector clocks, and end-to-end encrypted multi-device sync over Matrix with no vendor cloud or account.
+- [Pulse](https://changelinglabs.com/pulse/) - Open-source (MIT) offline-first strength and movement log (installable PWA) storing sets, food check-ins and recovery check-ins in local IndexedDB, with JSON backup plus CSV and Markdown exports and optional multi-device sync through Supabase email-code sign-in. Uses cookieless GoatCounter pageviews on the production domain only.
 
 ### Research, Reading & Media
 
